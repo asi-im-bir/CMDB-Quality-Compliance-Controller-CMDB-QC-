@@ -1,0 +1,4 @@
+Asset ID,Asset Name,Criticality Level
+ASSET-001,DB 12,High
+ASSET-002,Server 12,High
+ASSET-010,Server 2,High

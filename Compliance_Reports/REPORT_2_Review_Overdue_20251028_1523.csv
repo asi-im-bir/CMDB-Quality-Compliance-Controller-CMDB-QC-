@@ -1,0 +1,17 @@
+Asset ID,Asset Name,Asset Owner,Days Overdue
+ASSET-002,Server 12,MISSING,139
+ASSET-004,Network Device 3,Mehmet Can,138
+ASSET-009,Network Device 5,MISSING,107
+ASSET-011,DB 14,Ayse Yilmaz,142
+ASSET-012,Server 6,Mehmet Can,101
+ASSET-014,Server 1,DevOps Team,133
+ASSET-017,Network Device 7,MISSING,104
+ASSET-018,Network Device 14,DevOps Team,133
+ASSET-022,Network Device 11,Ayse Yilmaz,91
+ASSET-024,DB 9,Mehmet Can,105
+ASSET-031,Server 13,Ayse Yilmaz,134
+ASSET-036,Server 11,Mehmet Can,101
+ASSET-038,Network Device 10,Mehmet Can,102
+ASSET-041,Network Device 12,Ayse Yilmaz,112
+ASSET-044,Network Device 8,DevOps Team,133
+ASSET-045,Network Device 1,Ayse Yilmaz,128
