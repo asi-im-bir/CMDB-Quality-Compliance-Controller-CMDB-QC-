@@ -7,22 +7,6 @@
 [![ISO 27001](https://img.shields.io/badge/Framework-ISO%2027001-orange.svg)]()
 [![NIS 2](https://img.shields.io/badge/Directive-NIS%202-blueviolet.svg)]()
 
----
-
-## 📚 Table of Contents
-- [🎯 Project Goal](#-project-goal)
-- [💡 Real-World Problem](#-real-world-problem)
-- [💻 Technology Stack](#-technology-stack)
-- [⚙️ How the Code Works](#️-how-the-code-works)
-- [📊 Key Deliverables](#-key-deliverables)
-- [✅ Solved Compliance Challenges](#-solved-compliance-challenges)
-- [🚀 ISO 27001 Alignment Roadmap](#-iso27001-alignment-roadmap)
-- [🧠 Integrations](#-integrations)
-- [🔍 ISO 27001 Alignment Matrix](#-iso27001-alignment-matrix)
-- [🚀 Future Enhancements](#-future-enhancements)
-- [🧮 Achievements & Metrics](#-achievements--metrics)
-- [📁 Deliverables](#-deliverables)
-- [🧩 Summary](#-summary)
 
 ---
 
@@ -183,6 +167,3 @@ The **CMDB-QC** project is a **hands-on GRC Automation & Security Engineering** 
 
 ---
 
-<p align="center">
-  <b>📎 Author:</b> Your Name | <a href="https://www.linkedin.com/in/yourprofile">LinkedIn</a> | <a href="mailto:your@email.com">Email</a>
-</p>
